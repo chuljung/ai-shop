@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI SHOP · 소식받기</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <a href="index.html" class="nav-logo brand-font">AI SHOP</a>
+  <div class="nav-links" id="nav-links">
+    <a href="index.html" class="nav-link">첫 화면</a>
+    <a href="menu.html" class="nav-link">메뉴판</a>
+    <a href="about.html" class="nav-link">소개</a>
+    <a href="contact.html" class="nav-link">오시는 길</a>
+    <a href="gallery.html" class="nav-link">갤러리</a>
+    <a href="subscribe.html" class="nav-link current">소식받기</a>
+    <a href="newsletter.html" class="nav-link">뉴스레터</a>
+  </div>
+  <div class="nav-actions">
+    <button id="theme-toggle" aria-label="다크 모드 전환">🌙</button>
+    <button id="nav-toggle" class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="logo brand-font">소식받기</div>
+  <p class="tagline">이번 달엔 이런 질문을 가장 많이 받았어요 — 혹시 사장님 가게에도 해당되지 않으세요? 저희 소식, 가장 먼저 받아보세요.</p>
+</div>
+
+<main>
+
+  <section id="news-intro" class="reveal">
+    <h2 class="section-title brand-font">어떤 소식을 보내드리나요</h2>
+    <div class="news-types">
+      <div class="news-type-card">
+        <div class="icon">🍽️</div>
+        <h3>신메뉴</h3>
+        <p>새로운 상담 메뉴가 생기면 가장 먼저 알려드려요.</p>
+      </div>
+      <div class="news-type-card">
+        <div class="icon">🎓</div>
+        <h3>클래스</h3>
+        <p>AI 활용법을 함께 배우는 소모임 소식을 전해드려요.</p>
+      </div>
+      <div class="news-type-card">
+        <div class="icon">🎉</div>
+        <h3>이벤트</h3>
+        <p>추천 조합 할인 같은 이벤트 소식을 놓치지 않게 챙겨드려요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" class="reveal">
+    <h2 class="section-title brand-font">구독 신청</h2>
+
+    <form class="subscribe-form" id="subscribe-form">
+      <input type="text" id="subscribe-name" placeholder="이름을 알려주세요" required>
+      <input type="email" id="subscribe-email" placeholder="이메일 주소를 남겨주세요" required>
+      <button type="submit" class="cta-button">구독 신청하기</button>
+    </form>
+
+    <div class="subscribe-success" id="subscribe-success" hidden>
+      <p id="subscribe-success-text"></p>
+    </div>
+  </section>
+
+  <section id="back" class="reveal">
+    <div class="cta-wrap">
+      <a href="index.html" class="cta-button">← 첫 화면으로 돌아가기</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-nav">
+    <a href="index.html">첫 화면</a>
+    <a href="menu.html">메뉴판</a>
+    <a href="about.html">소개</a>
+    <a href="contact.html">오시는 길</a>
+    <a href="gallery.html">갤러리</a>
+    <a href="subscribe.html">소식받기</a>
+    <a href="newsletter.html">뉴스레터</a>
+  </div>
+  <p class="copyright">© 2026 AI SHOP. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
