@@ -57,12 +57,17 @@
     <h2 class="section-title brand-font">구독 신청</h2>
 
     <form class="subscribe-form" id="subscribe-form">
-      <input type="text" id="subscribe-name" placeholder="이름을 알려주세요" required>
-      <input type="email" id="subscribe-email" placeholder="이메일 주소를 남겨주세요" required>
-      <button type="submit" class="cta-button">구독 신청하기</button>
+      <input type="text" id="subscribe-name" placeholder="홍길동" required>
+      <input type="email" id="subscribe-email" placeholder="hello@example.com" required>
+      <label class="consent-row">
+        <input type="checkbox" id="subscribe-consent">
+        <span>이름·이메일 수집에 동의합니다. 소식 발송 목적으로만 사용하고, 안전하게 보관할게요.</span>
+      </label>
+      <button type="submit" class="cta-button" id="subscribe-submit" disabled>구독 신청하기</button>
     </form>
 
     <div class="subscribe-success" id="subscribe-success" hidden>
+      <div class="success-icon">🎉</div>
       <p id="subscribe-success-text"></p>
     </div>
   </section>

@@ -158,9 +158,14 @@ body {
   transition: filter 0.2s ease, transform 0.15s ease;
 }
 
-.cta-button:hover {
+.cta-button:not(:disabled):hover {
   filter: brightness(1.08);
   transform: translateY(-2px);
+}
+
+.cta-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
 .cta-wrap { text-align: center; }
@@ -574,17 +579,45 @@ h2.section-title {
   align-self: center;
 }
 
+.consent-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  text-align: left;
+  cursor: pointer;
+}
+
+.consent-row input[type="checkbox"] {
+  margin-top: 3px;
+  flex-shrink: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
 .subscribe-success {
-  max-width: 420px;
+  max-width: 480px;
   margin: 0 auto;
   text-align: center;
   background: var(--cta-bg);
   color: var(--cta-ink);
-  border-radius: 16px;
-  padding: 32px 28px;
+  border-radius: 20px;
+  padding: 56px 40px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.12);
 }
 
-.subscribe-success p { margin: 0; font-size: 0.98rem; }
+.subscribe-success .success-icon {
+  font-size: 2.6rem;
+  margin-bottom: 16px;
+}
+
+.subscribe-success p {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
 
 /* newsletter.html */
 
@@ -601,6 +634,26 @@ h2.section-title {
   text-align: center;
   font-weight: 600;
   color: var(--brand);
+}
+
+.confetti-piece {
+  position: fixed;
+  top: -12px;
+  z-index: 200;
+  pointer-events: none;
+  opacity: 0.9;
+  animation: confetti-fall linear forwards;
+}
+
+@keyframes confetti-fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .confetti-piece { display: none; }
 }
 
 /* gallery.html */
